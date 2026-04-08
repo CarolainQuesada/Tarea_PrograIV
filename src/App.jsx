@@ -1,0 +1,27 @@
+import { Routes, Route } from "react-router-dom";
+import Menu from "./components/Menu";
+import InicioPage from "./pages/InicioPage";
+import UsuariosPage from "./pages/UsuariosPage";
+import ProductosPage from "./pages/ProductosPage";
+import ClientesPage from "./pages/ClientesPage";
+import ProveedoresPage from "./pages/ProveedoresPage";
+
+function App() {
+  return (
+    <div className="app-shell">
+      <Menu />
+
+      <main className="app-content">
+        <Routes>
+          <Route path="/" element={<InicioPage />} />
+          <Route path="/usuarios" element={<UsuariosPage />} />
+          <Route path="/productos" element={<ProductosPage />} />
+          <Route path="/clientes" element={<ClientesPage />} />
+          <Route path="/proveedores" element={<ProveedoresPage />} />
+        </Routes>
+      </main>
+    </div>
+  );
+}
+
+export default App;
